@@ -1,0 +1,6 @@
+{
+  "name": "HisabX",
+  "description": "অফলাইন ব্যক্তিগত হিসাব-নিকাশ, আয়-ব্যয়, ধার-দেনা, ওয়ালেট, বাজেট ও রিপোর্ট ম্যানেজার",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

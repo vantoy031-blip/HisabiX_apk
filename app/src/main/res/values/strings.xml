@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">HisabX</string>
+    <string name="app_tagline">আপনার সম্পূর্ণ অফলাইন হিসাব-নিকাশ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_transactions">লেনদেন</string>
+    <string name="nav_debts">ধার-দেনা</string>
+    <string name="nav_reports">রিপোর্ট</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Dashboard -->
+    <string name="total_balance">মোট ব্যালেন্স</string>
+    <string name="total_income">মোট আয়</string>
+    <string name="total_expense">মোট ব্যয়</string>
+    <string name="total_receivable">আমি পাবো</string>
+    <string name="total_payable">আমি দেবো</string>
+    <string name="monthly_overview">মাসিক আয় ও ব্যয়</string>
+    <string name="recent_transactions">সাম্প্রতিক লেনদেন</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="quick_actions">দ্রুত কাজ</string>
+    <string name="action_add_income">আয় যোগ</string>
+    <string name="action_add_expense">ব্যয় যোগ</string>
+    <string name="action_lend">ধার দিন</string>
+    <string name="action_borrow">ধার নিন</string>
+    <string name="offline_badge">১০০% অফলাইন</string>
+
+    <!-- Common -->
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছে ফেলুন</string>
+    <string name="edit">সম্পাদনা</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="amount_label">পরিমাণ (৳)</string>
+    <string name="note_label">নোট (ঐচ্ছিক)</string>
+    <string name="account_label">অ্যাকাউন্ট / ওয়ালেট</string>
+    <string name="category_label">ক্যাটাগরি</string>
+    <string name="date_label">তারিখ</string>
+    <string name="time_label">সময়</string>
+    <string name="due_date_label">পরিশোধের তারিখ (ঐচ্ছিক)</string>
+    <string name="person_name_label">ব্যক্তির নাম</string>
+    <string name="phone_label">মোবাইল নম্বর (ঐচ্ছিক)</string>
+    <string name="search_hint">খুঁজুন…</string>
+    <string name="all">সব</string>
+    <string name="income">আয়</string>
+    <string name="expense">ব্যয়</string>
+    <string name="transfer">স্থানান্তর</string>
+    <string name="settled">পরিশোধিত</string>
+    <string name="active">চলমান</string>
+    <string name="remaining">বাকি</string>
+    <string name="paid">পরিশোধ</string>
+    <string name="confirm_delete_title">মুছে ফেলার নিশ্চিতকরণ</string>
+    <string name="confirm_delete_msg">আপনি কি নিশ্চিত যে এই তথ্যটি মুছে ফেলতে চান? এটি পূর্বাবস্থায় ফেরানো যাবে না।</string>
+
+    <!-- Validation errors -->
+    <string name="err_invalid_amount">সঠিক টাকার পরিমাণ লিখুন (০ এর বেশি)</string>
+    <string name="err_required_name">নাম লেখা আবশ্যক</string>
+    <string name="err_select_account">একটি অ্যাকাউন্ট নির্বাচন করুন</string>
+    <string name="err_select_category">একটি ক্যাটাগরি নির্বাচন করুন</string>
+    <string name="err_same_account">উৎস ও গন্তব্য অ্যাকাউন্ট ভিন্ন হতে হবে</string>
+    <string name="err_overpay">পরিশোধের পরিমাণ বাকি টাকার চেয়ে বেশি হতে পারবে না</string>
+    <string name="err_duplicate_account">এই নামে ইতোমধ্যে একটি অ্যাকাউন্ট রয়েছে</string>
+    <string name="err_duplicate_category">এই নামে ইতোমধ্যে একটি ক্যাটাগরি রয়েছে</string>
+</resources>
